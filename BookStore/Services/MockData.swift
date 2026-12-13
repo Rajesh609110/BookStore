@@ -1,0 +1,42 @@
+import Foundation
+
+enum MockData {
+    static let books: [Book] = [
+        Book(id: "1", title: "The Pragmatic Programmer", author: "Andrew Hunt",
+             synopsis: "Classic advice on crafting maintainable software, from pragmatic thinking to career-long learning.",
+             category: "Technology", price: 39.99, rating: 4.7, stock: 12, coverURL: nil),
+        Book(id: "2", title: "Clean Architecture", author: "Robert C. Martin",
+             synopsis: "A craftsman's guide to software structure and design, and the rules that keep systems flexible.",
+             category: "Technology", price: 34.50, rating: 4.4, stock: 5, coverURL: nil),
+        Book(id: "3", title: "Dune", author: "Frank Herbert",
+             synopsis: "A desert planet, a prophecy, and the spice that moves empires.",
+             category: "Fiction", price: 14.99, rating: 4.8, stock: 30, coverURL: nil),
+        Book(id: "4", title: "Sapiens", author: "Yuval Noah Harari",
+             synopsis: "A brief history of humankind, from the Stone Age to the age of artificial intelligence.",
+             category: "History", price: 18.00, rating: 4.6, stock: 0, coverURL: nil),
+        Book(id: "5", title: "Atomic Habits", author: "James Clear",
+             synopsis: "Tiny changes, remarkable results. A proven framework for building good habits.",
+             category: "Self-Help", price: 16.20, rating: 4.7, stock: 22, coverURL: nil),
+        Book(id: "6", title: "The Hobbit", author: "J.R.R. Tolkien",
+             synopsis: "Bilbo Baggins joins a company of dwarves on an unexpected journey to reclaim a lost kingdom.",
+             category: "Fiction", price: 12.75, rating: 4.9, stock: 18, coverURL: nil),
+        Book(id: "7", title: "A Brief History of Time", author: "Stephen Hawking",
+             synopsis: "From the Big Bang to black holes, a landmark introduction to cosmology.",
+             category: "Science", price: 15.50, rating: 4.6, stock: 9, coverURL: nil),
+        Book(id: "8", title: "Cosmos", author: "Carl Sagan",
+             synopsis: "A personal voyage through the universe and the story of how we came to know it.",
+             category: "Science", price: 17.25, rating: 4.8, stock: 14, coverURL: nil),
+        Book(id: "9", title: "The Girl with the Dragon Tattoo", author: "Stieg Larsson",
+             synopsis: "A journalist and a hacker unravel a decades-old disappearance inside a wealthy family.",
+             category: "Mystery", price: 13.99, rating: 4.3, stock: 20, coverURL: nil),
+        Book(id: "10", title: "Gone Girl", author: "Gillian Flynn",
+             synopsis: "On their fifth anniversary, a woman vanishes and her husband becomes the prime suspect.",
+             category: "Mystery", price: 12.99, rating: 4.2, stock: 7, coverURL: nil),
+        Book(id: "11", title: "Educated", author: "Tara Westover",
+             synopsis: "A memoir of a woman who leaves a survivalist family to earn a PhD from Cambridge.",
+             category: "Biography", price: 15.00, rating: 4.7, stock: 11, coverURL: nil),
+        Book(id: "12", title: "Steve Jobs", author: "Walter Isaacson",
+             synopsis: "The exclusive biography of the co-founder of Apple, based on over forty interviews.",
+             category: "Biography", price: 19.99, rating: 4.5, stock: 8, coverURL: nil)
+    ]
+}
